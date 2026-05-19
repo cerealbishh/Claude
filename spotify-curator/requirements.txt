@@ -11,8 +11,8 @@ tenacity>=8.3.0
 # Language detection
 langdetect>=1.0.9
 
-# AI
-anthropic>=0.40.0
+# AI (Gemini for naming + lyrical scoring — free tier)
+google-generativeai>=0.8.0
 
 # Embeddings — local (default, free, MPS on M1)
 sentence-transformers>=3.3.0
